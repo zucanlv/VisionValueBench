@@ -497,9 +497,9 @@
     },
     {
       "file": "CITATION.bib",
-      "sha256": "1b97e3c830db7fc08bcfe90be66d72c7073c44b41e98318dc62bef175a773081",
-      "bytes": 481,
-      "source": "added for the public benchmark and evaluation release on 2026-11-25"
+      "sha256": "07234b8d5729f4c7ec1375f0ac0812b3cc487cf770a120e6969d545a1fe396eb",
+      "bytes": 372,
+      "source": "added for the public benchmark and evaluation release on 2026-11-25; arXiv identifier added 2026-12-08"
     }
   ],
   "repository_url": "https://github.com/zucanlv/VisionValueBench",

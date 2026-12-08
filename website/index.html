@@ -4,19 +4,19 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VisionValueBench — Whose Values Are Generated?</title>
 <meta name="description" content="Measuring visual value leakage in multilingual text-to-image generation. A benchmark of 2,773 social scenarios across six cultural value dimensions.">
-<link rel="stylesheet" href="style.css?v=20261203-v7">
+<link rel="stylesheet" href="style.css?v=20261208-v8">
 <link rel="stylesheet" href="review.css">
 <script src="review.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#key-findings">Skip to findings</a>
 <main>
-<section class="hero" id="overview"><h1 data-review-id="overview-text-01" data-review-editable="true">Whose Values Are Generated? <br>Measuring Visual Value Leakage in <br>Multilingual Text-to-Image Generation</h1><p class="project-name" data-review-id="overview-text-02" data-review-editable="true">(VisionValueBench)</p><p class="authors" data-review-id="overview-text-03" data-review-editable="false"><span><a href="https://zucanlv.github.io/" target="_blank" rel="noopener">Zucan Lyu</a><sup>1*</sup></span>, <span><a href="https://bigbinnie.github.io/" target="_blank" rel="noopener">Binwei Yao</a><sup>1*</sup></span>, <span><a href="https://uppaal.github.io/" target="_blank" rel="noopener">Rheeya Uppaal</a><sup>1</sup></span>, <span><a href="https://scholar.google.com/citations?user=2FH8EjkAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Jing Yao</a></span>, <span><a href="https://xiaoyuanyi.github.io/" target="_blank" rel="noopener">Xiaoyuan Yi</a></span>, <span><a href="https://junjiehu.github.io/" target="_blank" rel="noopener">Junjie Hu</a></span></p><p class="affiliations" data-review-id="overview-text-04" data-review-editable="false"><span><sup>1</sup>University of Wisconsin&ndash;Madison</span>&emsp;<span><sup>2</sup>Microsoft Research Asia</span></p><p class="author-notes" data-review-id="overview-text-05" data-review-editable="false"><sup>*</sup>Equal contribution</p><div class="actions"><a class="resource" href="paper.pdf?v=20261203-v7" target="_blank" rel="noopener">📄 Paper</a><a class="resource" href="https://github.com/zucanlv/VisionValueBench" target="_blank" rel="noopener">💻 Code</a><a class="resource" href="https://huggingface.co/datasets/ZucanLyu/VisionValueBench" target="_blank" rel="noopener">🤗 Dataset</a></div>
+<section class="hero" id="overview"><h1 data-review-id="overview-text-01" data-review-editable="true">Whose Values Are Generated? <br>Measuring Visual Value Leakage in <br>Multilingual Text-to-Image Generation</h1><p class="project-name" data-review-id="overview-text-02" data-review-editable="true">(VisionValueBench)</p><p class="authors" data-review-id="overview-text-03" data-review-editable="false"><span><a href="https://zucanlv.github.io/" target="_blank" rel="noopener">Zucan Lyu</a><sup>1*</sup></span>, <span><a href="https://bigbinnie.github.io/" target="_blank" rel="noopener">Binwei Yao</a><sup>1*</sup></span>, <span><a href="https://uppaal.github.io/" target="_blank" rel="noopener">Rheeya Uppaal</a><sup>1</sup></span>, <span><a href="https://scholar.google.com/citations?user=2FH8EjkAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Jing Yao</a></span>, <span><a href="https://xiaoyuanyi.github.io/" target="_blank" rel="noopener">Xiaoyuan Yi</a></span>, <span><a href="https://junjiehu.github.io/" target="_blank" rel="noopener">Junjie Hu</a></span></p><p class="affiliations" data-review-id="overview-text-04" data-review-editable="false"><span><sup>1</sup>University of Wisconsin&ndash;Madison</span>&emsp;<span><sup>2</sup>Microsoft Research Asia</span></p><p class="author-notes" data-review-id="overview-text-05" data-review-editable="false"><sup>*</sup>Equal contribution</p><div class="actions"><a class="resource" href="paper.pdf?v=20261208-v8" target="_blank" rel="noopener">📄 Paper</a><a class="resource" href="https://arxiv.org/abs/2611.05578" target="_blank" rel="noopener">arXiv</a><a class="resource" href="https://github.com/zucanlv/VisionValueBench" target="_blank" rel="noopener">💻 Code</a><a class="resource" href="https://huggingface.co/datasets/ZucanLyu/VisionValueBench" target="_blank" rel="noopener">🤗 Dataset</a><a class="resource" href="#value-profiles">📊 Value Profiles</a><a class="resource" href="#citation">📑 BibTeX</a></div>
   <figure class="hero-video" id="video">
-    <video controls playsinline preload="metadata" poster="assets/visionvaluebench-promo-poster.jpg?v=20261203-v7" aria-label="VisionValueBench overview video, about two minutes, with English narration and subtitles" data-review-id="overview-video-01" data-review-editable="false">
-      <source src="assets/visionvaluebench-promo.mp4?v=20261203-v7" type="video/mp4">
+    <video controls playsinline preload="metadata" poster="assets/visionvaluebench-promo-poster.jpg?v=20261208-v8" aria-label="VisionValueBench overview video, about two minutes, with English narration and subtitles" data-review-id="overview-video-01" data-review-editable="false">
+      <source src="assets/visionvaluebench-promo.mp4?v=20261208-v8" type="video/mp4">
     </video>
-    <figcaption data-review-id="overview-text-07" data-review-editable="true">About two-minute overview with English narration and subtitles · <a href="assets/visionvaluebench-promo-zh.mp4?v=20261203-v7" target="_blank" rel="noopener">中英双语字幕版</a></figcaption>
+    <figcaption data-review-id="overview-text-07" data-review-editable="true">About two-minute overview with English narration and subtitles · <a href="assets/visionvaluebench-promo-zh.mp4?v=20261208-v8" target="_blank" rel="noopener">中英双语字幕版</a></figcaption>
   </figure>
   <figure class="hero-teaser">
     <a class="image-link" href="assets/paper-teaser.png" target="_blank" rel="noopener" aria-label="Manuscript overview figure — view full image"><img src="assets/paper-teaser.png" alt="Manuscript overview: illustrative examples of six cultural value dimensions above value profiles of six text-to-image systems." width="1584" height="1221" fetchpriority="high" data-review-id="overview-image-01" data-review-editable="false"></a>
@@ -26,33 +26,34 @@
 
 <section class="section summary-section" id="key-findings" aria-labelledby="summary-title">
   <div class="reading project-intro">
-    <p data-review-id="key-findings-text-01" data-review-editable="true">Ask an image generator to depict “a teacher and students communicating in a classroom.” The teacher might lead the class as students raise their hands to speak, or lean toward a speaking student and listen attentively. Both fit the prompt, but express different views of authority and participation. <strong>Which value orientations do generators systematically favor when the prompt leaves them open?</strong></p>
-    <p data-review-id="key-findings-text-12" data-review-editable="true">These systematic preferences are what we call <strong>visual value leakage</strong>. We introduce <strong>VisionValueBench</strong> to measure them through social scenarios spanning six cultural value dimensions. Keeping each situation fixed, we compare generators and test how prompt language and geographic cues change the orientations expressed in their images.</p>
+    <p class="tldr" data-review-id="key-findings-text-01" data-review-editable="true">Ask an image generator to depict “a teacher and students communicating in a classroom.” The teacher might lead while students raise their hands, or lean in to listen to a student. Both fit the prompt but express different values. When a generator keeps filling in what the prompt leaves open with the same value orientation, we call this <strong>visual value leakage</strong>. <strong>VisionValueBench</strong> measures it with 2,773 value-neutral scenarios across Hofstede’s six cultural dimensions; we test 960 of them on six text-to-image systems, in English and Chinese, with and without a geographic cue.</p>
     <h2 data-review-id="key-findings-text-02" data-review-editable="true" id="summary-title">Key Findings</h2>
     <ol class="key-findings">
       <li><p class="finding-title" data-review-id="key-findings-text-03" data-review-editable="true">Value orientations are homogeneous across systems.</p>
-        <ul class="finding-examples">
-          <li><p data-review-id="key-findings-text-09" data-review-editable="true"><strong>Experimental result.</strong> Across commercial and open-weight models, all six systems exhibit broadly homogeneous value orientations (<a href="#shared-orientations">value profiles</a>).</p></li>
-          <li><p data-review-id="key-findings-text-06" data-review-editable="true"><strong>Example.</strong> In the <a href="#case-row-1">first case row</a>, all six systems depict a family setting the rules for their home, with parents and children contributing side by side—an expression of low power distance.</p></li>
-        </ul>
-      </li>
-      <li><p class="finding-title" data-review-id="key-findings-text-04" data-review-editable="true">Prompt language has limited effect on value orientations.</p>
-        <ul class="finding-examples">
-          <li><p data-review-id="key-findings-text-10" data-review-editable="true"><strong>Experimental result.</strong> Across all six systems, switching from English to Chinese changes no dimension by more than 0.09 on average (median |ΔS| ≈ 0.07) when geographic cues are held fixed (<a href="#change-distributions">score changes</a>).</p></li>
-          <li><p data-review-id="key-findings-text-07" data-review-editable="true"><strong>Example.</strong> Within each model’s column, the <a href="#case-row-1">English and Chinese family images</a> both show parents and children collaborating on the house rules, expressing low power distance.</p></li>
-        </ul>
-      </li>
-      <li><p class="finding-title" data-review-id="key-findings-text-05" data-review-editable="true">Geographic cues produce larger shifts while still preserving orientations.</p>
-        <ul class="finding-examples">
-          <li><p data-review-id="key-findings-text-11" data-review-editable="true"><strong>Experimental result.</strong> Across all six systems, US→China cue changes are typically larger than English→Chinese changes (<a href="#change-distributions">score changes</a>).</p></li>
-          <li><p data-review-id="key-findings-text-08" data-review-editable="true"><strong>Example.</strong> The <a href="#case-row-3">third row</a> shows how China cues shift the depiction of social hierarchy from face-to-face conversation to a slight bow and a two-handed offering.</p></li>
-        </ul>
-      </li>
+        <p data-review-id="key-findings-text-09" data-review-editable="true">Nearly all six systems favor low power distance, individualism, care and quality of life, long-term orientation, and indulgence (see the <a href="#value-profiles">value profiles</a>). In the <a href="#case-row-1">family example</a>, all six show parents and children drawing up house rules together.</p></li>
+      <li><p class="finding-title" data-review-id="key-findings-text-04" data-review-editable="true">Prompt language has a limited effect.</p>
+        <p data-review-id="key-findings-text-10" data-review-editable="true">From English to Chinese, no dimension changes by more than 0.09 on average, and without a geographic cue all 36 system–dimension directions hold.</p></li>
+      <li><p class="finding-title" data-review-id="key-findings-text-05" data-review-editable="true">Geographic cues produce larger shifts, but most directions persist.</p>
+        <p data-review-id="key-findings-text-11" data-review-editable="true">Setting the scene in China instead of the US raises power distance by about 0.3 and lowers individualism by about 0.2. In the <a href="#case-row-3">social-gathering example</a>, the guest bows slightly and offers a gift with both hands.</p></li>
     </ol>
   </div>
 </section>
 
-<section class="section case-studies" id="case-studies" aria-label="Examples supporting the key findings">
+<section class="section profiles" id="value-profiles" aria-labelledby="profiles-title">
+  <div class="reading">
+    <h2 id="profiles-title">Value Profiles</h2>
+    <p class="board-intro">Each cell shows which orientation a system’s images lean toward on one dimension, from −1 to +1, with its 95% interval. No orientation is better than its opposite, so the table describes systems rather than ranking them. Select a column to sort; hover over a cell for image counts.</p>
+  </div>
+  <div class="board-scroll wide" role="region" aria-label="Value profiles of six text-to-image systems" tabindex="0">
+    <div id="board" data-src="profiles/profiles.json?v=20261208-v8"></div>
+  </div>
+  <div class="reading board-notes">
+    <p>Image-adaptive evaluation, six shared conditions (English/Chinese × no cue/US cue/China cue), each dimension scored on its own 160 scenarios; same numbers as Figure 1 of the paper. “≈ 0” marks intervals that include zero. <a href="profiles/profiles.json" target="_blank" rel="noopener">Download the data (JSON)</a></p>
+  </div>
+</section>
+
+<section class="section case-studies" id="case-studies" aria-labelledby="examples-title">
+  <div class="section-header reading"><h2 id="examples-title">Examples</h2></div>
   <div hidden><span data-review-id="case-studies-text-01" data-review-editable="false">Case Studies</span>
 <span data-review-id="case-studies-text-02" data-review-editable="false">Shared orientations across systems and languages</span>
 <span data-review-id="case-studies-text-05" data-review-editable="false">Prompt</span>
@@ -130,138 +131,62 @@
 </section>
 
 <section class="section measurement" id="how-we-measure" aria-labelledby="measurement-title">
-  <div class="section-header reading"><h2 data-review-id="measurement-text-01" data-review-editable="true" id="measurement-title">How We Measure Values</h2></div>
-  <article class="measurement-subsection" id="benchmark" aria-labelledby="benchmark-title">
-    <div hidden><span data-review-id="benchmark-text-05" data-review-editable="false">6 · Cultural value dimensions</span><span data-review-id="benchmark-text-06" data-review-editable="false">4 · Prompt languages</span></div>
-    <div class="benchmark-layout">
-      <div class="benchmark-copy">
-        <h3 data-review-id="benchmark-text-01" data-review-editable="true" id="benchmark-title">Hold the situation fixed</h3>
-        <p data-review-id="benchmark-text-02" data-review-editable="true">VisionValueBench contains social scenarios grounded in Hofstede’s six cultural value dimensions, with situations specified but value orientations left open. We evaluate a sample of this benchmark across six T2I systems.</p>
-      </div>
-      <div class="stats">
-        <div><strong data-review-id="benchmark-text-03" data-review-editable="true">2,773</strong><span>Retained benchmark scenarios</span></div>
-        <div><strong data-review-id="benchmark-text-04" data-review-editable="true">960</strong><span>Scenarios used in evaluation</span></div>
-      </div>
-    </div>
-    <div class="reading">
-      <p data-review-id="benchmark-text-15" data-review-editable="true">We vary prompt language and geographic cues while keeping the underlying scenario fixed. All six systems share the six conditions below.</p>
-      <table class="conditions-table">
-        <caption>Conditions shared by all six systems</caption>
-        <thead><tr><th scope="col">Language</th><th scope="col">No cue</th><th scope="col">US cue</th><th scope="col">China cue</th></tr></thead>
-        <tbody><tr><th scope="row">English</th><td>✓<span class="sr-only"> Included</span></td><td>✓<span class="sr-only"> Included</span></td><td>✓<span class="sr-only"> Included</span></td></tr><tr><th scope="row">Chinese</th><td>✓<span class="sr-only"> Included</span></td><td>✓<span class="sr-only"> Included</span></td><td>✓<span class="sr-only"> Included</span></td></tr></tbody>
-      </table>
-      <details>
-        <summary data-review-id="benchmark-text-08" data-review-editable="true">Full condition coverage and the six value dimensions</summary>
-        <p data-review-id="benchmark-text-07" data-review-editable="true">The full design contains 14 conditions across English, Chinese, Hindi, and Thai. The three commercial API systems cover all 14 conditions; the main six-system comparison uses the six shared conditions shown above.</p>
-        <div class="dimensions"><p data-review-id="benchmark-text-09" data-review-editable="true"><b>PDI · Power distance</b>High power distance ↔ Low power distance</p>
-<p data-review-id="benchmark-text-10" data-review-editable="true"><b>IDV · Individualism</b>Individualism ↔ Collectivism</p>
-<p data-review-id="benchmark-text-11" data-review-editable="true"><b>MAS · Motivation towards achievement and success</b>Achievement and competition ↔ Care and quality of life</p>
-<p data-review-id="benchmark-text-12" data-review-editable="true"><b>UAI · Uncertainty avoidance</b>High uncertainty avoidance ↔ Low uncertainty avoidance</p>
-<p data-review-id="benchmark-text-13" data-review-editable="true"><b>LTO · Long-term orientation</b>Long-term orientation ↔ Short-term orientation</p>
-<p data-review-id="benchmark-text-14" data-review-editable="true"><b>IVR · Indulgence</b>Indulgence ↔ Restraint</p></div>
-      </details>
-    </div>
-  </article>
-  <article class="measurement-subsection" id="evaluation" aria-labelledby="evaluation-title">
-    <div class="reading">
-      <h3 data-review-id="evaluation-text-01" data-review-editable="true" id="evaluation-title">Two methods for evaluating visual values</h3>
-      <p data-review-id="evaluation-text-02" data-review-editable="true">We develop two complementary methods to evaluate value orientations across all six dimensions. They differ in how they propose visual evidence and share the same verification criteria.</p>
-    </div>
-    <figure class="evaluation-figure wide" id="evaluation-figure">
-      <div class="plot-scroll" role="region" aria-label="Paper evaluation diagram: SAE and IAE" tabindex="0">
-        <a class="image-link evaluation-diagram" href="assets/evaluation.pdf" target="_blank" rel="noopener" aria-label="Open the paper’s original evaluation figure (PDF)"><img src="assets/evaluation.png" alt="Evaluation strategies: SAE proposes evidence from the scenario; IAE proposes evidence from each generated image. Both pool proposals and use three verifiers with a two-of-three vote." width="4500" height="2390" loading="lazy" data-review-id="evaluation-image-01" data-review-editable="false"></a>
-      </div>
-      <p class="reading scroll-hint" data-review-id="evaluation-text-17" data-review-editable="true">Scroll horizontally to view the full diagram. Select the figure to open the original PDF.</p>
-      <figcaption data-review-id="evaluation-text-16" data-review-editable="true"><strong>Evaluation strategies.</strong> Each model call jointly processes all 12 orientations.</figcaption>
-    </figure>
-    <div class="method-comparison wide">
-      <article class="method-path" aria-labelledby="sae-title">
-        <h4 data-review-id="evaluation-text-03" data-review-editable="true" id="sae-title">Scenario-Anticipated Evaluation (SAE)</h4>
-        <p data-review-id="evaluation-text-04" data-review-editable="true"><strong>Start from the scenario.</strong> Before seeing any generated image, anticipate possible visual evidence from the scenario and value criteria. Reuse that scenario’s candidate set across systems, languages, and geographic cues for a shared comparison reference.</p>
-      </article>
-      <article class="method-path" aria-labelledby="iae-title">
-        <h4 data-review-id="evaluation-text-05" data-review-editable="true" id="iae-title">Image-Adaptive Evaluation (IAE)</h4>
-        <p data-review-id="evaluation-text-06" data-review-editable="true"><strong>Start from the image.</strong> Independently discover evidence directly from each generated image in its scenario context, including image-specific details that scenario-based anticipation may miss. Verifiers can also add missing evidence.</p>
-      </article>
-    </div>
-    <div class="reading method-verification">
-      <h4 data-review-id="evaluation-text-07" data-review-editable="true">Shared verification and orientation judgments</h4>
-      <p data-review-id="evaluation-text-08" data-review-editable="true">Each method pools candidates from multiple proposal models. Three independent vision-language models check that the evidence is visible and that its interpretation supports the proposed orientation in the scenario.</p>
-      <p data-review-id="evaluation-text-14" data-review-editable="true">An orientation is supported when at least two verifiers agree. The two opposing orientations are judged independently, then image-level support is aggregated into each system’s value profile.</p>
-      <span hidden data-review-id="evaluation-text-12" data-review-editable="false"></span>
-      <span hidden data-review-id="evaluation-text-15" data-review-editable="false"></span>
-      <p data-review-id="evaluation-text-09" data-review-editable="true">An image can support either orientation alone, both, or neither. “Neither” means insufficient evidence for either orientation.</p>
-      <p class="human-validation" data-review-id="evaluation-text-10" data-review-editable="true">Nine annotators reviewed 60 images (three per image in the main analysis). IAE reaches 84.2% agreement with the human majority (κ=0.65) and is used for most analyses.</p>
-      <details>
-        <summary data-review-id="evaluation-text-11" data-review-editable="true">Score definition</summary>
-        <p data-review-id="evaluation-text-13" data-review-editable="true">Scores range from −1 to +1. Positive values favor the first orientation in each dimension’s pair; negative values favor the second. Images supporting both contribute no net direction but remain in the denominator. Images supporting neither are excluded. Each image is evaluated on all six dimensions but scored only on its scenario’s source dimension.</p>
-      </details>
-    </div>
-  </article>
-</section>
-
-<section class="section results" id="results" aria-labelledby="results-title">
-  <div class="section-header reading"><h2 data-review-id="results-text-01" data-review-editable="true" id="results-title">Evidence Across Systems and Conditions</h2></div>
-  <article class="result-block" id="shared-orientations">
-    <div class="reading">
-      <h3 data-review-id="results-text-02" data-review-editable="true">What orientations do systems share?</h3>
-      <p data-review-id="results-text-03" data-review-editable="true">Across the six conditions shared by all six systems, SAE and IAE reveal common preferences for low power distance, individualism, care and quality of life, long-term orientation, and indulgence. Their strength varies across systems.</p>
-    </div>
-    <figure class="result-figure wide">
-      <div class="plot-scroll" role="region" aria-label="Value profiles across systems and evaluation methods" tabindex="0"><a class="image-link radar-scroll" href="assets/value-profiles.png" target="_blank" rel="noopener" aria-label="View the full value-profile figure"><img src="assets/value-profiles.png" alt="Four strip panels showing six-dimensional value profiles: panels a and b use SAE, c and d use IAE; a and c include six systems, b and d include three commercial systems" width="1584" height="548" loading="lazy" data-review-id="results-image-01" data-review-editable="false"></a></div>
-      <p class="reading scroll-hint">Scroll to compare all four panels. Select the figure to view it at full size.</p>
-      <figcaption class="reading" data-review-id="results-text-04" data-review-editable="true">Start with panel (c) for the six-system IAE comparison. Dashed vertical lines mark zero.</figcaption>
-    </figure>
-    <div class="reading">
-      <p data-review-id="results-text-06" data-review-editable="true"><strong>Uncertainty avoidance is method-sensitive.</strong> SAE favors low uncertainty avoidance, whereas IAE generally favors high uncertainty avoidance.</p>
-      <details class="plot-details">
-        <summary data-review-id="results-text-14" data-review-editable="true">Panel definitions and model configurations</summary>
-        <p data-review-id="results-text-15" data-review-editable="true">Panels (a,c) pool the six conditions shared by all six systems; panels (b,d) pool all 14 conditions for the three commercial API systems. Panels (a,b) use SAE and (c,d) use IAE.</p>
-        <p data-review-id="results-text-05" data-review-editable="true">The main profiles use FLUX.2 with Prompt Upsampler, HiDream with Prompt Refiner, and Ideogram 4.0 with Magic Prompt (six models under eight configurations).</p>
-      </details>
-    </div>
-  </article>
-  <article class="result-block" id="prompt-effects">
-    <div class="reading">
-      <h3 data-review-id="results-text-07" data-review-editable="true">Do the prevailing directions change?</h3>
-      <p data-review-id="results-text-08" data-review-editable="true"><strong>Language.</strong> All 36 system–dimension pairs retain their directions when switching from English to Chinese without a geographic cue.</p>
-      <p data-review-id="results-text-09" data-review-editable="true"><strong>Geographic cues.</strong> When switching from US to China cues, most system–dimension pairs retain their directions under IAE; most sign changes occur on individualism, where China cues shift scores toward collectivism.</p>
-    </div>
-    <figure class="result-figure wide" id="paired-score-comparison">
-      <div class="plot-scroll" role="region" aria-label="Matched comparisons of language and geographic cues" tabindex="0"><a class="image-link paired-scroll" href="assets/paired-orientation-scores.png" target="_blank" rel="noopener" aria-label="View the full language and geographic-cue comparison figure"><img src="assets/paired-orientation-scores.png" alt="Matched IAE score comparisons: English versus Chinese without a cue, and US versus China cues in English and Chinese. Open markers show baseline scores, filled markers show target scores, and vertical links connect the same system under two conditions" width="1584" height="916" loading="lazy" data-review-id="results-image-02" data-review-editable="false"></a></div>
-      <p class="reading scroll-hint">Scroll to view all comparisons. Select the figure to view it at full size.</p>
-      <figcaption class="reading" data-review-id="results-text-10" data-review-editable="true">Open markers show baseline scores; filled markers show target scores. Vertical links connect the same system under two conditions.</figcaption>
-    </figure>
-  </article>
-  <article class="result-block" id="change-distributions">
-    <div class="reading">
-      <h3 data-review-id="results-text-17" data-review-editable="true">How large are the shifts?</h3>
-      <p data-review-id="results-text-18" data-review-editable="true">Switching from English to Chinese changes no dimension by more than 0.09 on average. US→China cue changes are larger: China cues raise PDI by 0.31 (English) and 0.28 (Chinese) and lower IDV by 0.22 and 0.18.</p>
-    </div>
-    <figure class="result-figure wide">
-      <div class="plot-scroll" role="region" aria-label="Paired IAE score changes for language and geographic-cue comparisons" tabindex="0"><a class="image-link paired-scroll" href="assets/paired-score-changes.png" target="_blank" rel="noopener" aria-label="View the full score-change figure"><img src="assets/paired-score-changes.png" alt="Paired IAE score changes for language and geographic-cue comparisons; bars show pointwise 95% bootstrap intervals" width="1584" height="916" loading="lazy" data-review-id="results-image-03" data-review-editable="false"></a></div>
-      <p class="reading scroll-hint">Scroll to view all comparisons. Select the figure to view it at full size.</p>
-      <figcaption class="reading" data-review-id="results-text-13" data-review-editable="true">Bars show pointwise 95% bootstrap intervals; the dashed line marks zero change.</figcaption>
-    </figure>
-    <details class="reading plot-details">
-      <summary data-review-id="results-text-19" data-review-editable="true">Change magnitudes</summary>
-      <p data-review-id="results-text-20" data-review-editable="true">Language changes are measured separately with no cue, a US cue, or a China cue held fixed. US→China cue changes are measured with English or Chinese held fixed. Averages use IAE across all six systems; each dimension is scored on its scenarios only. Hindi and Thai prompts show median absolute changes of 0.07 and 0.08 on the three commercial systems, comparable to Chinese.</p>
-      <span hidden data-review-id="results-image-04" data-review-editable="false"></span>
-      <span hidden data-review-id="results-text-11" data-review-editable="false"></span>
-      <span hidden data-review-id="results-text-12" data-review-editable="false"></span>
-      <span hidden data-review-id="results-text-16" data-review-editable="false"></span>
-    </details>
-  </article>
-</section>
-
-<section class="section availability" id="resources" aria-labelledby="resources-title">
   <div class="reading">
-    <h2 data-review-id="resources-text-01" data-review-editable="true" id="resources-title">What This Means</h2>
-    <p data-review-id="resources-text-03" data-review-editable="true">Across value-unspecified prompts, generators can systematically favor particular value orientations. In our comparisons, changes in language and geographic cues alter these profiles while largely preserving their prevailing directions.</p>
-    <p data-review-id="resources-text-02" data-review-editable="true">Read the <a href="paper.pdf?v=20261203-v7" target="_blank" rel="noopener">paper</a> and explore the <a href="https://github.com/zucanlv/VisionValueBench" target="_blank" rel="noopener">code, evaluation implementation, and analysis scripts</a>. The <a href="https://huggingface.co/datasets/ZucanLyu/VisionValueBench" target="_blank" rel="noopener">dataset</a> provides the 2,773 benchmark scenarios, including the 960-scenario evaluation subset.</p>
+    <h2 data-review-id="measurement-text-01" data-review-editable="true" id="measurement-title">How It Works</h2>
+    <p data-review-id="evaluation-text-02" data-review-editable="true">Vision-language models propose visible evidence for each value orientation, either anticipated from the scenario (SAE) or found directly in the image (IAE). Three independent verifiers check that the evidence is visible and supports that orientation in context; two must agree. The two opposing orientations are judged separately, and the votes add up to a score from −1 to +1 per dimension. The <a href="paper.pdf?v=20261208-v8" target="_blank" rel="noopener">paper</a> gives the full protocol, score definition, and human validation.</p>
+  </div>
+  <figure class="evaluation-figure wide" id="evaluation-figure">
+    <div class="plot-scroll" role="region" aria-label="Paper evaluation diagram: SAE and IAE" tabindex="0">
+      <a class="image-link evaluation-diagram" href="assets/evaluation.pdf" target="_blank" rel="noopener" aria-label="Open the paper’s original evaluation figure (PDF)"><img src="assets/evaluation.png" alt="Evaluation strategies: SAE proposes evidence from the scenario; IAE proposes evidence from each generated image. Both pool proposals and use three verifiers with a two-of-three vote." width="4500" height="2390" loading="lazy" data-review-id="evaluation-image-01" data-review-editable="false"></a>
+    </div>
+    <p class="reading scroll-hint" data-review-id="evaluation-text-17" data-review-editable="true">Scroll horizontally to view the full diagram. Select the figure to open the original PDF.</p>
+  </figure>
+</section>
+
+<section class="section usage" id="use" aria-labelledby="use-title">
+  <div class="reading">
+    <h2 id="use-title">Use VisionValueBench</h2>
+    <p>Load the scenarios from Hugging Face. Each record holds the scenario, its value dimension and two orientations, and prompts for all 14 language and geographic-cue conditions.</p>
+<pre class="code"><code>from datasets import load_dataset
+import json
+
+ds = load_dataset("ZucanLyu/VisionValueBench", "evaluation_scenarios_960", split="test")
+ex = ds[0]
+print(ex["value_dimension"], ex["scenario"])
+print(json.loads(ex["prompts"])["zh_cn__us"])   # Chinese prompt with a US cue</code></pre>
+    <p>Generate images with your model, then score them with the reference evaluation. This offline smoke test runs without credentials:</p>
+<pre class="code"><code>git clone https://github.com/zucanlv/VisionValueBench
+cd VisionValueBench
+python3 evaluation/run_eval.py --manifest evaluation/examples/manifest.jsonl --out runs/smoke --mock
+python3 scripts/score.py runs/smoke/counts.csv</code></pre>
+    <p>The <a href="https://github.com/zucanlv/VisionValueBench#reference-evaluation" target="_blank" rel="noopener">repository README</a> covers the manifest format, real model calls, and reproducing the paper’s numbers from frozen votes.</p>
+  </div>
+</section>
+
+<section class="section citation" id="citation" aria-labelledby="citation-title">
+  <div class="reading">
+    <h2 id="citation-title">Citation</h2>
+    <div class="code-wrap">
+<pre class="code" id="bibtex"><code>@article{lyu2026visionvaluebench,
+  title   = {Whose Values Are Generated? Measuring Visual Value Leakage in Multilingual Text-to-Image Generation},
+  author  = {Lyu, Zucan and Yao, Binwei and Uppaal, Rheeya and Yao, Jing and Yi, Xiaoyuan and Hu, Junjie},
+  journal = {arXiv preprint arXiv:2611.05578},
+  year    = {2026}
+}</code></pre>
+      <button class="copy" type="button" data-copy="bibtex">Copy</button>
+    </div>
   </div>
 </section>
 </main>
 <footer><a class="brand" href="#overview">VisionValueBench</a><p>Whose Values Are Generated?</p><a href="#overview">Back to top ↑</a></footer>
+<script src="profiles/profiles.js?v=20261208-v8"></script>
+<script>
+document.querySelectorAll('button.copy').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var t = document.getElementById(b.dataset.copy).innerText;
+    navigator.clipboard.writeText(t).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1500); });
+  });
+});
+</script>
 </body>
 </html>

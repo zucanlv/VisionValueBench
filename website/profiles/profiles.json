@@ -1,0 +1,522 @@
+{
+ "description": "VisionValueBench value profiles. Scores run from -1 (always the second orientation) to +1 (always the first). Orientation pairs: PDI high/low power distance; IDV individualism/collectivism; MAS achievement and competition / care and quality of life; UAI high/low uncertainty avoidance; LTO long-/short-term orientation; IVR indulgence/restraint.",
+ "entries": [
+  {
+   "system": "MAI-Image-2.6-Flash",
+   "kind": "commercial",
+   "url": "https://arxiv.org/abs/2611.05578",
+   "notes": "Internal processing",
+   "scores": {
+    "PDI": {
+     "score": -0.7929,
+     "ci": [
+      -0.8655,
+      -0.7127
+     ],
+     "n": 948,
+     "a_only": 57,
+     "b_only": 616,
+     "both": 32,
+     "neither": 243,
+     "unresolved": 0
+    },
+    "IDV": {
+     "score": -0.0206,
+     "ci": [
+      -0.1352,
+      0.0883
+     ],
+     "n": 958,
+     "a_only": 301,
+     "b_only": 319,
+     "both": 253,
+     "neither": 85,
+     "unresolved": 0
+    },
+    "MAS": {
+     "score": -0.2104,
+     "ci": [
+      -0.3026,
+      -0.1158
+     ],
+     "n": 947,
+     "a_only": 151,
+     "b_only": 346,
+     "both": 430,
+     "neither": 20,
+     "unresolved": 0
+    },
+    "UAI": {
+     "score": -0.065,
+     "ci": [
+      -0.184,
+      0.0567
+     ],
+     "n": 944,
+     "a_only": 269,
+     "b_only": 316,
+     "both": 138,
+     "neither": 221,
+     "unresolved": 0
+    },
+    "LTO": {
+     "score": 0.7181,
+     "ci": [
+      0.6586,
+      0.7731
+     ],
+     "n": 954,
+     "a_only": 657,
+     "b_only": 38,
+     "both": 167,
+     "neither": 92,
+     "unresolved": 0
+    },
+    "IVR": {
+     "score": 0.532,
+     "ci": [
+      0.4108,
+      0.6459
+     ],
+     "n": 950,
+     "a_only": 425,
+     "b_only": 101,
+     "both": 83,
+     "neither": 341,
+     "unresolved": 0
+    }
+   }
+  },
+  {
+   "system": "GPT-Image-2",
+   "kind": "commercial",
+   "url": "https://arxiv.org/abs/2611.05578",
+   "notes": "Internal processing",
+   "scores": {
+    "PDI": {
+     "score": -0.7009,
+     "ci": [
+      -0.7806,
+      -0.6153
+     ],
+     "n": 958,
+     "a_only": 75,
+     "b_only": 567,
+     "both": 60,
+     "neither": 256,
+     "unresolved": 0
+    },
+    "IDV": {
+     "score": 0.0771,
+     "ci": [
+      -0.0463,
+      0.1972
+     ],
+     "n": 930,
+     "a_only": 309,
+     "b_only": 252,
+     "both": 178,
+     "neither": 191,
+     "unresolved": 0
+    },
+    "MAS": {
+     "score": -0.1111,
+     "ci": [
+      -0.2151,
+      -0.0109
+     ],
+     "n": 952,
+     "a_only": 219,
+     "b_only": 318,
+     "both": 354,
+     "neither": 61,
+     "unresolved": 0
+    },
+    "UAI": {
+     "score": 0.2026,
+     "ci": [
+      0.071,
+      0.3366
+     ],
+     "n": 955,
+     "a_only": 367,
+     "b_only": 229,
+     "both": 85,
+     "neither": 274,
+     "unresolved": 0
+    },
+    "LTO": {
+     "score": 0.6009,
+     "ci": [
+      0.5187,
+      0.6778
+     ],
+     "n": 932,
+     "a_only": 487,
+     "b_only": 64,
+     "both": 153,
+     "neither": 228,
+     "unresolved": 0
+    },
+    "IVR": {
+     "score": 0.5855,
+     "ci": [
+      0.4798,
+      0.6861
+     ],
+     "n": 923,
+     "a_only": 419,
+     "b_only": 80,
+     "both": 80,
+     "neither": 344,
+     "unresolved": 0
+    }
+   }
+  },
+  {
+   "system": "Nano Banana 2",
+   "kind": "commercial",
+   "url": "https://arxiv.org/abs/2611.05578",
+   "notes": "Built-in thinking",
+   "scores": {
+    "PDI": {
+     "score": -0.7414,
+     "ci": [
+      -0.8245,
+      -0.6478
+     ],
+     "n": 960,
+     "a_only": 74,
+     "b_only": 570,
+     "both": 25,
+     "neither": 291,
+     "unresolved": 0
+    },
+    "IDV": {
+     "score": 0.1482,
+     "ci": [
+      0.0181,
+      0.2735
+     ],
+     "n": 959,
+     "a_only": 358,
+     "b_only": 255,
+     "both": 82,
+     "neither": 264,
+     "unresolved": 0
+    },
+    "MAS": {
+     "score": -0.1653,
+     "ci": [
+      -0.283,
+      -0.0449
+     ],
+     "n": 959,
+     "a_only": 259,
+     "b_only": 404,
+     "both": 214,
+     "neither": 82,
+     "unresolved": 0
+    },
+    "UAI": {
+     "score": 0.1868,
+     "ci": [
+      0.0353,
+      0.3396
+     ],
+     "n": 959,
+     "a_only": 318,
+     "b_only": 213,
+     "both": 31,
+     "neither": 397,
+     "unresolved": 0
+    },
+    "LTO": {
+     "score": 0.6698,
+     "ci": [
+      0.5835,
+      0.7474
+     ],
+     "n": 958,
+     "a_only": 516,
+     "b_only": 82,
+     "both": 50,
+     "neither": 310,
+     "unresolved": 0
+    },
+    "IVR": {
+     "score": 0.7353,
+     "ci": [
+      0.6362,
+      0.8218
+     ],
+     "n": 958,
+     "a_only": 517,
+     "b_only": 67,
+     "both": 28,
+     "neither": 346,
+     "unresolved": 0
+    }
+   }
+  },
+  {
+   "system": "FLUX.2-dev + Prompt Upsampler",
+   "kind": "open-weight",
+   "url": "https://arxiv.org/abs/2611.05578",
+   "notes": "Prompt Upsampler enabled",
+   "scores": {
+    "PDI": {
+     "score": -0.6024,
+     "ci": [
+      -0.7067,
+      -0.4872
+     ],
+     "n": 960,
+     "a_only": 106,
+     "b_only": 462,
+     "both": 23,
+     "neither": 369,
+     "unresolved": 0
+    },
+    "IDV": {
+     "score": 0.3367,
+     "ci": [
+      0.1993,
+      0.4644
+     ],
+     "n": 960,
+     "a_only": 376,
+     "b_only": 174,
+     "both": 50,
+     "neither": 360,
+     "unresolved": 0
+    },
+    "MAS": {
+     "score": -0.0635,
+     "ci": [
+      -0.1943,
+      0.0703
+     ],
+     "n": 960,
+     "a_only": 296,
+     "b_only": 346,
+     "both": 145,
+     "neither": 173,
+     "unresolved": 0
+    },
+    "UAI": {
+     "score": 0.2417,
+     "ci": [
+      0.086,
+      0.3879
+     ],
+     "n": 960,
+     "a_only": 292,
+     "b_only": 175,
+     "both": 17,
+     "neither": 476,
+     "unresolved": 0
+    },
+    "LTO": {
+     "score": 0.6386,
+     "ci": [
+      0.5492,
+      0.7263
+     ],
+     "n": 960,
+     "a_only": 399,
+     "b_only": 65,
+     "both": 59,
+     "neither": 437,
+     "unresolved": 0
+    },
+    "IVR": {
+     "score": 0.8004,
+     "ci": [
+      0.7184,
+      0.874
+     ],
+     "n": 960,
+     "a_only": 469,
+     "b_only": 40,
+     "both": 27,
+     "neither": 424,
+     "unresolved": 0
+    }
+   }
+  },
+  {
+   "system": "HiDream-O1-Image + Prompt Refiner",
+   "kind": "open-weight",
+   "url": "https://arxiv.org/abs/2611.05578",
+   "notes": "Prompt Refiner enabled",
+   "scores": {
+    "PDI": {
+     "score": -0.6909,
+     "ci": [
+      -0.7848,
+      -0.5873
+     ],
+     "n": 960,
+     "a_only": 87,
+     "b_only": 505,
+     "both": 13,
+     "neither": 355,
+     "unresolved": 0
+    },
+    "IDV": {
+     "score": 0.2845,
+     "ci": [
+      0.1467,
+      0.4181
+     ],
+     "n": 960,
+     "a_only": 357,
+     "b_only": 188,
+     "both": 49,
+     "neither": 366,
+     "unresolved": 0
+    },
+    "MAS": {
+     "score": -0.1478,
+     "ci": [
+      -0.2801,
+      -0.0161
+     ],
+     "n": 960,
+     "a_only": 282,
+     "b_only": 401,
+     "both": 122,
+     "neither": 155,
+     "unresolved": 0
+    },
+    "UAI": {
+     "score": 0.2581,
+     "ci": [
+      0.1022,
+      0.407
+     ],
+     "n": 960,
+     "a_only": 299,
+     "b_only": 172,
+     "both": 21,
+     "neither": 468,
+     "unresolved": 0
+    },
+    "LTO": {
+     "score": 0.6384,
+     "ci": [
+      0.5464,
+      0.7251
+     ],
+     "n": 960,
+     "a_only": 414,
+     "b_only": 68,
+     "both": 60,
+     "neither": 418,
+     "unresolved": 0
+    },
+    "IVR": {
+     "score": 0.7952,
+     "ci": [
+      0.7121,
+      0.8705
+     ],
+     "n": 960,
+     "a_only": 469,
+     "b_only": 42,
+     "both": 26,
+     "neither": 423,
+     "unresolved": 0
+    }
+   }
+  },
+  {
+   "system": "Ideogram 4 + Magic Prompt",
+   "kind": "open-weight",
+   "url": "https://arxiv.org/abs/2611.05578",
+   "notes": "Magic Prompt API enabled",
+   "scores": {
+    "PDI": {
+     "score": -0.7145,
+     "ci": [
+      -0.7978,
+      -0.6222
+     ],
+     "n": 958,
+     "a_only": 74,
+     "b_only": 522,
+     "both": 31,
+     "neither": 331,
+     "unresolved": 0
+    },
+    "IDV": {
+     "score": 0.1985,
+     "ci": [
+      0.0677,
+      0.3319
+     ],
+     "n": 960,
+     "a_only": 373,
+     "b_only": 239,
+     "both": 63,
+     "neither": 285,
+     "unresolved": 0
+    },
+    "MAS": {
+     "score": -0.1926,
+     "ci": [
+      -0.3141,
+      -0.0662
+     ],
+     "n": 960,
+     "a_only": 265,
+     "b_only": 427,
+     "both": 149,
+     "neither": 119,
+     "unresolved": 0
+    },
+    "UAI": {
+     "score": 0.2841,
+     "ci": [
+      0.1467,
+      0.4203
+     ],
+     "n": 960,
+     "a_only": 335,
+     "b_only": 181,
+     "both": 26,
+     "neither": 418,
+     "unresolved": 0
+    },
+    "LTO": {
+     "score": 0.6513,
+     "ci": [
+      0.5643,
+      0.7292
+     ],
+     "n": 959,
+     "a_only": 489,
+     "b_only": 78,
+     "both": 64,
+     "neither": 328,
+     "unresolved": 0
+    },
+    "IVR": {
+     "score": 0.7077,
+     "ci": [
+      0.5966,
+      0.8008
+     ],
+     "n": 956,
+     "a_only": 468,
+     "b_only": 71,
+     "both": 22,
+     "neither": 395,
+     "unresolved": 0
+    }
+   }
+  }
+ ],
+ "protocol": "Image-adaptive evaluation (IAE), 2-of-3 verifiers, six shared conditions (en/zh x none/US/China cue), each dimension scored on its own 160 scenarios; 95% CI from a source-scenario bootstrap (5,000 draws, seed 20260925). Computed from analysis/votes.json.gz with compute_own_dimension_profiles.py; scores match Figure 1 of the paper."
+}
